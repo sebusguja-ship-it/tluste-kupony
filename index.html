@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tłuste Kupony — promocje i giveaway'e</title>
+  <meta name="description" content="Tłuste Kupony — najlepsze promocje, kody i giveaway'e. Dołącz do Discorda i zgarniaj kupony!" />
+  <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    :root{ --gold: #D4AF37; --dark-900: #0b0b0d; --dark-800: #0f1113; --muted: #9ca3af; }
+    .glow-gold{ text-shadow: 0 2px 12px rgba(212,175,55,0.12), 0 1px 3px rgba(212,175,55,0.08);}    
+    .card-backdrop{ background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.04);} 
+  </style>
+</head>
+<body class="bg-gradient-to-b from-gray-900 via-black to-black text-gray-200 min-h-screen font-sans">
+  <header class="max-w-6xl mx-auto px-6 pt-8">
+    <nav class="flex items-center justify-between">
+      <a href="#home" class="flex items-center space-x-3">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-yellow-500 to-yellow-400 flex items-center justify-center text-black font-bold">TK</div>
+        <div>
+          <h1 class="text-xl font-extrabold">Tłuste Kupony</h1>
+          <p class="text-sm text-gray-400">Kupony • Promocje • Giveaway</p>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center space-x-4">
+        <a href="#kupony" class="text-sm hover:text-white">Kupony</a>
+        <a href="#giveaway" class="text-sm hover:text-white">Giveaway</a>
+        <a href="#discord" class="text-sm hover:text-white">Discord</a>
+        <a href="#kontakt" class="text-sm hover:text-white">Kontakt</a>
+        <a href="#" id="ctaTop" class="ml-4 inline-flex items-center px-4 py-2 rounded-2xl bg-gradient-to-r from-yellow-400 to-yellow-500 text-black font-bold shadow-lg">Dołącz teraz</a>
+      </div>
+      <button id="mobileMenuBtn" class="md:hidden p-2 rounded bg-gray-800">☰</button>
+    </nav>
+  </header>
+
+  <section id="home" class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center gap-8">
+    <div class="flex-1">
+      <h2 class="text-4xl md:text-5xl font-extrabold leading-tight glow-gold">Tłuste Kupony<br><span class="text-gray-300 text-xl font-medium">— Twoje źródło najlepszych kodów i dropów</span></h2>
+      <p class="mt-6 text-gray-400 max-w-xl">Codzienne kupony, ekskluzywne dropy dla VIP i community-driven giveaway'e. Dołącz do naszej społeczności na Discordzie i zgarniaj promocje zanim wygasną.</p>
+      <div class="mt-8 flex items-center space-x-4">
+        <a href="#discord" id="ctaHero" class="inline-flex items-center px-6 py-3 rounded-2xl bg-gradient-to-r from-yellow-400 to-yellow-500 text-black font-bold shadow-lg">Dołącz do Discorda</a>
+        <a href="#kupony" class="inline-flex items-center px-4 py-2 rounded-2xl border border-gray-700 text-sm">Zobacz kupony</a>
+      </div>
+      <ul class="mt-8 text-sm text-gray-500 space-y-2">
+        <li>✔️ Codzienne publikacje</li>
+        <li>✔️ Kanały VIP z ekskluzywnymi kodami</li>
+        <li>✔️ Proste zasady i szybkie payouty</li>
+      </ul>
+    </div>
+    <div class="flex-1">
+      <div class="card-backdrop p-6 rounded-2xl shadow-xl">
+        <h3 class="text-lg font-semibold">Aktualne kupony — szybki rzut oka</h3>
+        <p class="text-sm text-gray-400 mt-2">Kliknij przycisk <span class="font-semibold">Kopiuj</span> żeby skopiować kod. Nie zapomnij przeczytać warunków.</p>
+        <div id="couponList" class="mt-4 space-y-3">
+          <div class="p-4 rounded-xl bg-gray-900 border border-gray-800 flex items-center justify-between">
+            <div>
+              <div class="text-sm text-gray-400">Kupon publiczny</div>
+              <div class="text-lg font-semibold">10%OFF-FOOD</div>
+              <div class="text-xs text-gray-500">Ważny do: 2025-11-30</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button class="copyBtn px-3 py-2 rounded bg-gray-800 text-sm">Kopiuj</button>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-gray-900 border border-gray-800 flex items-center justify-between">
+            <div>
+              <div class="text-sm text-gray-400">Kupon VIP</div>
+              <div class="text-lg font-semibold">VIP-50FREE</div>
+              <div class="text-xs text-gray-500">Tylko dla Członek VIP — sprawdź Discord</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button class="copyBtn px-3 py-2 rounded bg-yellow-500 text-black font-bold">Kopiuj</button>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-gray-900 border border-gray-800 flex items-center justify-between">
+            <div>
+              <div class="text-sm text-gray-400">Kupon weekend</div>
+              <div class="text-lg font-semibold">WEEKEND-25</div>
+              <div class="text-xs text-gray-500">Ważny do: 2025-12-01</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button class="copyBtn px-3 py-2 rounded bg-gray-800 text-sm">Kopiuj</button>
+            </div>
+          </div>
+        </div>
+        <div class="mt-6 text-center">
+          <a href="#kupony" class="inline-block px-5 py-2 rounded-full border border-gray-700 text-sm">Pełna lista kuponów</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="bg-gray-900 card-backdrop p-8 rounded-2xl shadow-lg">
+      <h3 class="text-2xl font-extrabold">O nas</h3>
+      <p class="mt-4 text-gray-400">Jesteśmy ekipą pasjonatów, która szuka i testuje najlepsze promocje w sieci — agregujemy kupony, organizujemy giveaway'e i tworzymy miejsce, gdzie każdy może znaleźć świeże okazje. Nasz primary kanał komunikacji to Discord — tam dzieje się najwięcej!</p>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="p-4 rounded-xl border border-gray-800">
+          <h4 class="font-semibold">Codzienne dropy</h4>
+          <p class="text-sm text-gray-400 mt-2">Krótka selekcja najlepszych kuponów każdego dnia.</p>
+        </div>
+        <div class="p-4 rounded-xl border border-gray-800">
+          <h4 class="font-semibold">Kanały VIP</h4>
+          <p class="text-sm text-gray-400 mt-2">Ekskluzywne kody dla naszych najaktywniejszych członków.</p>
+        </div>
+        <div class="p-4 rounded-xl border border-gray-800">
+          <h4 class="font-semibold">Giveaway'y</h4>
+          <p class="text-sm text-gray-400 mt-2">Regularne losowania, szybkie rozdania, przejrzyste zasady.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kupony" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="flex items-center justify-between">
+      <h3 class="text-2xl font-extrabold">Aktualne kupony</h3>
+      <div class="text-sm text-gray-400">Filtr: <select id="filter" class="bg-gray-800 rounded px-2 py-1 ml-2"><option value="all">Wszystkie</option><option value="vip">VIP</option><option value="public">Publiczne</option></select></div>
+    </div>
+    <div id="couponGrid" class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+    </div>
+  </section>
+
+  <section id="giveaway" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="bg-gray-900 card-backdrop p-8 rounded-2xl shadow-lg">
+      <h3 class="text-2xl font-extrabold">Najbliższy giveaway</h3>
+      <p class="mt-2 text-gray-400">Friday Drop — co piątek o 18:00 CET. Zasady: reaguj pod ogłoszeniem na Discordzie, zwycięzca otrzymuje kod w DM.</p>
+      <div class="mt-6 flex flex-col md:flex-row gap-4">
+        <div class="flex-1 p-4 rounded-xl border border-gray-800">
+          <h4 class="font-semibold">Następny drop:</h4>
+          <p class="mt-2 text-gray-400">14.11.2025 — godz. 18:00 CET</p>
+        </div>
+        <div class="w-64">
+          <a href="#discord" class="block text-center px-4 py-3 rounded-2xl bg-gradient-to-r from-yellow-400 to-yellow-500 text-black font-bold">Ustaw przypomnienie / Dołącz</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="discord" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="p-6 card-backdrop rounded-2xl border border-gray-800">
+        <h3 class="text-xl font-extrabold">Dołącz do naszego Discorda</h3>
+        <p class="mt-2 text-gray-400">Najwięcej kuponów i szybkie dropsy są na Discordzie. Kliknij, dołącz i bądź online na piątkowy drop.</p>
+        <div class="mt-6 space-y-3">
+          <a id="discordInvite" href="https://discord.gg/FWAtp4xC" class="inline-flex px-5 py-3 rounded-2xl bg-gradient-to-r from-yellow-400 to-yellow-500 text-black font-bold">Dołącz do Discorda</a>
+          <a href="#" class="inline-flex px-4 py-2 rounded-2xl border border-gray-700">Zobacz kanały</a>
+        </div>
+      </div>
+      <div class="p-6 card-backdrop rounded-2xl border border-gray-800">
+        <h3 class="text-xl font-extrabold">Widget serwera</h3>
+        <p class="mt-2 text-gray-400">Jeśli chcesz, możesz zamienić poniższy iframe na oficjalny widget Discord (wstaw swój Server ID w ustawieniach Discord).</p>
+        <div class="mt-4">
+          <div class="bg-black rounded-md border border-gray-800 p-4 text-sm text-gray-400">
+            <p class="mb-2">Widget placeholder — wstaw live widget z Discord (Server ID required).</p>
+            <div class="bg-gray-900 p-3 rounded">
+              <p class="text-xs">👤 123 członków online</p>
+              <p class="text-xs">#ogolny • #kupony-dla-wszystkich</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="bg-gray-900 card-backdrop p-8 rounded-2xl shadow-lg">
+      <h3 class="text-2xl font-extrabold">Kontakt / Współpraca</h3>
+      <p class="mt-2 text-gray-400">Chcesz współpracować lub masz kupon do wrzucenia? Napisz do nas lub zostaw e-mail — oddzwonimy.</p>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <form id="contactForm" class="space-y-4" action="#" method="POST" onsubmit="handleContact(event)">
+          <input required name="name" placeholder="Imię / Nick" class="w-full p-3 rounded bg-gray-800 border border-gray-800" />
+          <input required type="email" name="email" placeholder="Twój email" class="w-full p-3 rounded bg-gray-800 border border-gray-800" />
+          <textarea required name="message" placeholder="Wiadomość" rows="4" class="w-full p-3 rounded bg-gray-800 border border-gray-800"></textarea>
+          <div class="flex items-center gap-3">
+            <button type="submit" class="px-4 py-2 rounded-2xl bg-yellow-500 text-black font-bold">Wyślij wiadomość</button>
+            <small class="text-xs text-gray-500">(Możesz też napisać: kontakt@tlustekupony.pl)</small>
+          </div>
+        </form>
+
+        <div class="p-4 rounded-xl border border-gray-800">
+          <h4 class="font-semibold">Zapisz się do newslettera</h4>
+          <p class="text-sm text-gray-400 mt-2">Dostawaj kupony i info o dropach prosto na maila.</p>
+          <form id="newsletterForm" action="#" onsubmit="handleNewsletter(event)" class="mt-4 flex gap-2">
+            <input required type="email" id="newsletterEmail" placeholder="Twój email" class="flex-1 p-3 rounded bg-gray-800 border border-gray-800" />
+            <button class="px-4 py-2 rounded-2xl bg-gray-800 border border-gray-700">Zapisz</button>
+          </form>
+          <p class="text-xs text-gray-500 mt-3">(Nie spamujemy. Zawsze możesz się wypisać.)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="mt-12 border-t border-gray-800 py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between text-sm text-gray-500">
+      <div>© 2025 Tłuste Kupony — Wszelkie prawa zastrzeżone.</div>
+      <div class="flex items-center gap-4 mt-4 md:mt-0">
+        <a href="#" class="text-gray-400">Polityka prywatności</a>
+        <a href="#" class="text-gray-400">Regulamin</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const COUPONS = [
+      {id:1, tag:'public', title:'10%OFF-FOOD', subtitle:'Kupon publiczny', expires:'2025-11-30'},
+      {id:2, tag:'vip', title:'VIP-50FREE', subtitle:'Tylko VIP', expires:'2025-12-05'},
+      {id:3, tag:'public', title:'WEEKEND-25', subtitle:'Weekendowa promocja', expires:'2025-12-01'},
+      {id:4, tag:'public', title:'FIFA14-BONUS', subtitle:'Kod promocyjny', expires:'2025-11-20'}
+    ];
+
+    function renderCoupons(filter='all'){
+      const grid = document.getElementById('couponGrid');
+      grid.innerHTML = '';
+      const list = COUPONS.filter(c=> filter==='all' ? true : c.tag===filter);
+      list.forEach(c=>{
+        const div = document.createElement('div');
+        div.className = 'p-4 rounded-xl bg-gray-900 border border-gray-800 flex flex-col justify-between';
+        div.innerHTML = `
+          <div>
+            <div class='text-sm text-gray-400'>${c.subtitle}</div>
+            <div class='text-lg font-semibold mt-1'>${c.title}</div>
+            <div class='text-xs text-gray-500 mt-1'>Ważny do: ${c.expires}</div>
+          </div>
+          <div class='mt-4 flex items-center justify-between'>
+            <button data-code='${c.title}' class='copyBtn px-3 py-2 rounded bg-gray-800 text-sm'>Kopiuj</button>
+            <div class='text-xs text-gray-400'>Tag: <span class='font-semibold'>${c.tag}</span></div>
+          </div>
+        `;
+        grid.appendChild(div);
+      })
+    }
+
+    document.addEventListener('click', (e)=>{
+      if(e.target && e.target.classList.contains('copyBtn')){
+        const code = e.target.getAttribute('data-code') || e.target.closest('div').querySelector('[data-code]')?.getAttribute('data-code');
+        if(!code){
+          const title = e.target.closest('div').querySelector('.font-semibold')?.innerText || 'KOD';
+          copyText(title);
+        } else copyText(code);
+        e.target.innerText = 'Skopiowano!';
+        setTimeout(()=> e.target.innerText = 'Kopiuj', 1500);
+      }
+    })
+
+    function copyText(text){
+      navigator.clipboard?.writeText(text).catch(()=>{
+        const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      });
+    }
+
+    document.getElementById('filter').addEventListener('change', (e)=> renderCoupons(e.target.value));
+    renderCoupons();
+
+    function handleContact(e){
+      e.preventDefault();
+      alert('Dzięki! Wiadomość wysłana (demo).');
+      e.target.reset();
+    }
+    function handleNewsletter(e){
+      e.preventDefault();
+      const mail = document.getElementById('newsletterEmail').value;
+      alert('Zapisano ' + mail + ' (demo).');
+      document.getElementById('newsletterEmail').value='';
+    }
+
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    mobileBtn.addEventListener('click', ()=>{
+      const nav = document.querySelector('header nav');
+      const menu = nav.querySelector('.md\\:flex');
+      if(menu) menu.classList.toggle('hidden');
+    });
+
+    document.getElementById('ctaTop').addEventListener('click', ()=> location.href = '#discord');
+    document.getElementById('ctaHero').addEventListener('click', ()=> location.href = '#discord');
+  </script>
+</body>
+</html>

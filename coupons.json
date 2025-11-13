@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "10%OFF-FOOD",
+    "tag": "public",
+    "expires": "2025-11-30"
+  },
+  {
+    "id": 2,
+    "title": "VIP-50FREE",
+    "tag": "vip",
+    "expires": "2025-12-05"
+  }
+]
